@@ -1,11 +1,20 @@
-<div align="center">
+# AI Career
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Early project outline for an AI career exploration tool.
 
-  <h1>Built with AI Studio</h2>
+## Project status
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This repository currently contains an outline. There is no runnable application yet.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Proposed first version
 
-</div>
+A student enters a target role and a few skills they already have. The tool suggests one practice project and explains which skill it exercises.
+
+For example, a student exploring data analysis who knows Python could clean a sample dataset, chart missing values and write a short explanation of their choices.
+
+## First milestone
+
+- Define a small set of roles and example skills.
+- Build a form that works with fictional profiles.
+- Show one recommendation and explain its connection to the selected role.
+- Add a reproducible example and setup instructions when the implementation lands.
